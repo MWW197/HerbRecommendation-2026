@@ -1,0 +1,28 @@
+# Local data, model artifacts and predictions
+/data/
+/features/
+/Herb_Recommendation_2026/
+/outputs/
+/result/
+/cache/
+/catboost_info/
+*.csv
+*.npz
+*.npy
+*.zip
+*.pt
+*.pth
+*.cbm
+*.pkl
+*.joblib
+*.log
+*.parquet
+
+# Python and editors
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.vscode/
+.idea/
+.DS_Store

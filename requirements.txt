@@ -1,0 +1,4 @@
+# Install the CUDA wheel first as described in README.md.
+torch==2.10.0
+numpy==2.5.4
+catboost==1.2.8
